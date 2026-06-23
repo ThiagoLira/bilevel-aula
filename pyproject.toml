@@ -1,0 +1,14 @@
+[project]
+name = "bilevel-aula"
+version = "0.1.0"
+description = "Interactive companion notebook for Bilevel Autoresearch (Qu & Lu, 2026)"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "marimo>=0.23.8",
+    "matplotlib>=3.10.9",
+    "numpy>=2.4.6",
+]
+
+[tool.marimo.runtime]
+watcher_on_save = "autorun"

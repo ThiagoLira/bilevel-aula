@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# uv
+.uv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Marimo runtime caches (notebooks live as plain .py, but the runtime
+# writes per-session state here that is not useful in a repo)
+__marimo__/session/
+
+# Local PDF + LaTeX source copy of the paper (link to arxiv instead)
+2603.23420
+2603.23420.pdf
+2603.23420-source.tar.gz
+
+# Local scratch
+/tmp/
